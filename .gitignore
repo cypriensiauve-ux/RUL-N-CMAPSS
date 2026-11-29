@@ -1,0 +1,15 @@
+# Raw N-CMAPSS data (2.45 GB): download it, never commit it
+*.h5
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
